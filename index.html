@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="روزنوشته عرفان؛ یادداشت‌هایی درباره اقتصاد، بازارهای مالی، روان‌شناسی و اندیشه.">
+  <title>روزنوشته عرفان</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html"><span class="brand-mark">ر</span><span>روزنوشته <b>عرفان</b></span></a>
+      <nav><a href="#latest">نوشته‌ها</a><a href="#about">درباره</a><a class="nav-admin" href="admin.html">ورود مدیر</a></nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow">یادداشت‌هایی برای دقیق‌تر دیدن</p>
+        <h1>هر روز، یک قدم<br><em>به سوی فهم عمیق‌تر.</em></h1>
+        <p class="hero-desc">اینجا درباره اقتصاد، بازارهای مالی، روان‌شناسی و پرسش‌هایی می‌نویسم که ارزش فکر کردن دارند.</p>
+        <a class="primary-btn" href="#latest">خواندن نوشته‌ها <span>←</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="sun"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="art-word">اندیشه<br><small>یادداشت · تحلیل · پرسش</small></div>
+        <div class="art-number">01</div>
+      </div>
+    </section>
+
+    <section class="wrap latest-section" id="latest">
+      <div class="section-head"><div><p class="eyebrow">از دفتر من</p><h2>تازه‌ترین نوشته‌ها</h2></div><span class="muted" id="post-count">در حال بارگذاری…</span></div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-category="همه">همه</button>
+        <button class="filter" data-category="اقتصاد">اقتصاد</button>
+        <button class="filter" data-category="بازارهای مالی">بازارهای مالی</button>
+        <button class="filter" data-category="روان‌شناسی">روان‌شناسی</button>
+        <button class="filter" data-category="اندیشه">اندیشه</button>
+      </div>
+      <div class="post-grid" id="posts">
+        <div class="empty-state">نوشته‌ها در حال بارگذاری هستند…</div>
+      </div>
+    </section>
+
+    <section class="about wrap" id="about">
+      <div class="about-symbol">«</div>
+      <div><p class="eyebrow">درباره این وبلاگ</p><h2>نوشتن، راهی برای روشن‌تر فکر کردن است.</h2><p>روزنوشته عرفان فضایی شخصی برای ثبت یادداشت‌ها، آموخته‌ها و تحلیل‌هاست؛ جایی برای پرسیدن، بررسی کردن و نزدیک‌تر شدن به پاسخ‌های بهتر.</p></div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><span>© روزنوشته عرفان</span><span>ساخته‌شده برای اندیشیدن و نوشتن</span></div></footer>
+
+  <dialog id="article-dialog" class="article-dialog">
+    <button class="dialog-close" id="dialog-close" aria-label="بستن">×</button>
+    <div id="article-content"></div>
+  </dialog>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
